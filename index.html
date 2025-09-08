@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Kenya - Your Ultimate Travel Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="theme-toggle">
+                <button class="toggle-btn" id="theme-toggle">
+                    <span>Dark Mode</span>
+                    <i>🌙</i>
+                </button>
+            </div>
+            <nav>
+                <a href="#" class="logo">Travel Kenya</a>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">Safaris</a></li>
+                    <li><a href="#">Accommodation</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Discover the Magic of Kenya</h1>
+            <p>From the vast savannas of Maasai Mara to the pristine beaches of Diani, Kenya offers unforgettable experiences for every traveler.</p>
+        </div>
+    </section>
+
+    <section class="destinations container">
+        <h2 class="section-title">Explore Kenya's Treasures</h2>
+        
+        <div class="dropdown">
+            <button class="dropdown-btn">Select a Destination <span>▼</span></button>
+            <div class="dropdown-content">
+                <a href="#" onclick="showDestination('maasai-mara')">Maasai Mara National Reserve</a>
+                <a href="#" onclick="showDestination('amboseli')">Amboseli National Park</a>
+                <a href="#" onclick="showDestination('diani')">Diani Beach</a>
+                <a href="#" onclick="showDestination('samburu')">Samburu National Reserve</a>
+                <a href="#" onclick="showDestination('nakuru')">Lake Nakuru National Park</a>
+            </div>
+        </div>
+
+        <div class="destination-info" id="destination-info">
+            <h3>Maasai Mara National Reserve</h3>
+            <p>Maasai Mara is one of Africa's most famous safari destinations, known for its exceptional population of lions, leopards, cheetahs, and the annual Great Migration of wildebeest and zebra.</p>
+            <p>The reserve is located in southwestern Kenya and covers an area of 1,510 square km. It's named after the Maasai people, the ancestral inhabitants of the area, and their description of the area when looked at from afar: "Mara" means "spotted" in the local Maasai language.</p>
+            <p><strong>Best Time to Visit:</strong> July to October for the Great Migration, though wildlife viewing is good year-round.</p>
+            <p><strong>Key Activities:</strong> Game drives, hot air balloon safaris, visiting Maasai villages, photography, and bird watching.</p>
+            <p><strong>Travel Tips:</strong> Book accommodations well in advance, especially during migration season. Bring binoculars, a good camera, and neutral-colored clothing for game drives.</p>
+        </div>
+    </section>
+
+    <section class="feedback container">
+        <h2 class="section-title">Share Your Experience</h2>
+        <form id="feedback-form">
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="destination">Destination Visited *</label>
+                <select id="destination" class="form-control" required>
+                    <option value="">Select a destination</option>
+                    <option value="maasai-mara">Maasai Mara National Reserve</option>
+                    <option value="amboseli">Amboseli National Park</option>
+                    <option value="diani">Diani Beach</option>
+                    <option value="samburu">Samburu National Reserve</option>
+                    <option value="nakuru">Lake Nakuru National Park</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="comments">Your Experience & Comments *</label>
+                <textarea id="comments" class="form-control" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Submit Feedback</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Travel Kenya. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
